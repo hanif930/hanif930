@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=200&section=header&text=Hello%20There!&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=200&section=header&text=Hello%20World!&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 # Hi, I'm Muhammad Hanif 👋
 
